@@ -152,35 +152,31 @@ p { margin: 0 0 1em; }
   box-shadow: 0 1px 0 rgb(255 255 255 / .8) inset, 0 24px 48px -16px rgb(23 37 84 / .28);
 }
 .hero-visual .panel-head, .hero-visual .panel-foot { border-color: rgb(15 23 42 / .08); }
-/* Hero: the OpenSprint help menu in the Windows system tray (illustrative) */
+/* Hero: the OpenSprint Support tray app (MeshCentral Assistant, branded) opened from the taskbar (illustrative) */
 .tray { width: 100%; max-width: 420px; display: grid; gap: .85rem; }
-.toast, .tray-menu {
+.toast, .assist {
+  width: min(100%, 340px); justify-self: end;
   background: var(--glass);
   -webkit-backdrop-filter: blur(22px) saturate(1.6); backdrop-filter: blur(22px) saturate(1.6);
   border: 1px solid var(--glass-line);
   box-shadow: 0 1px 0 rgb(255 255 255 / .8) inset, 0 24px 48px -16px rgb(23 37 84 / .28);
 }
-.toast { display: flex; align-items: center; gap: .8rem; padding: .85rem 1rem; border-radius: 14px; width: 88%; justify-self: end; }
+.toast { display: flex; align-items: center; gap: .8rem; padding: .85rem 1rem; border-radius: 14px; }
 .toast-icon { flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--ok); color: #fff; }
-.toast b, .tray-menu b { display: block; font-weight: 600; font-size: .94rem; letter-spacing: -.01em; }
+.toast b { display: block; font-weight: 600; font-size: .94rem; letter-spacing: -.01em; }
 .toast small { color: var(--muted); font-size: .8rem; }
-.tray-menu { border-radius: 16px; padding: .6rem; }
-.tray-head { display: flex; align-items: center; justify-content: space-between; padding: .55rem .65rem .8rem; border-bottom: 1px solid rgb(15 23 42 / .08); margin-bottom: .4rem; }
-.tray-head img { display: block; height: 22px; width: auto; }
-.tray-head small { color: var(--muted); font-size: .78rem; font-weight: 500; }
-.tray-menu ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .15rem; }
-.tray-menu li { display: flex; align-items: center; gap: .75rem; padding: .65rem; border-radius: 10px; font-size: .93rem; font-weight: 500; color: var(--fg); }
-.tray-menu li > svg { flex: none; color: var(--muted); }
-.tray-menu li > span { flex: 1; }
-.tray-menu li small { display: block; color: var(--muted); font-size: .78rem; font-weight: 400; margin-top: .1rem; }
-.tray-menu li em { font-style: normal; font-size: .75rem; font-weight: 600; padding: .15rem .55rem; border-radius: 999px; background: var(--brand-soft); color: var(--brand); }
-.tray-menu li.primary { background: var(--brand); color: #fff; align-items: flex-start; }
-.tray-menu li.primary > svg { color: #fff; margin-top: .1rem; }
-.tray-menu li.primary small { color: rgb(255 255 255 / .8); }
-.tray-device { margin-top: .4rem; padding: .8rem .65rem .45rem; border-top: 1px solid rgb(15 23 42 / .08); display: grid; grid-template-columns: auto 1fr; gap: 0 .75rem; align-items: baseline; }
-.tray-device small { grid-column: 1 / -1; color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; margin-bottom: .15rem; }
-.tray-device b { font-variant-numeric: tabular-nums; font-size: .88rem; }
-.tray-device span { color: var(--ok); font-size: .82rem; font-weight: 500; }
+.assist { border-radius: 14px; overflow: hidden; }
+.assist-bar { display: flex; align-items: center; gap: .55rem; padding: .55rem .85rem; font-size: .8rem; font-weight: 500; color: #3a3f47; border-bottom: 1px solid rgb(15 23 42 / .08); background: rgb(255 255 255 / .35); }
+.assist-bar img { display: block; }
+.assist-bar span { flex: 1; }
+.assist-bar svg { color: var(--muted); }
+.assist-body { display: grid; justify-items: center; gap: .2rem; padding: 1.5rem 1.25rem 1.15rem; text-align: center; }
+.assist-mark { display: block; margin-bottom: .75rem; filter: drop-shadow(0 12px 18px rgb(23 37 84 / .3)); }
+.assist-status { display: flex; align-items: center; gap: .5rem; font-weight: 600; font-size: .95rem; letter-spacing: -.01em; }
+.assist-status::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 3px var(--ok-soft); }
+.assist-body small { color: var(--muted); font-size: .8rem; }
+.assist-btn { margin-top: .9rem; width: 100%; display: flex; align-items: center; justify-content: center; gap: .5rem; padding: .7rem 1rem; border-radius: 999px; background: var(--accent); color: var(--accent-fg); font-weight: 500; font-size: .94rem; }
+.assist-body .assist-note { margin-top: .35rem; font-size: .76rem; }
 .taskbar {
   display: flex; align-items: center; justify-content: space-between;
   padding: .45rem .7rem; border-radius: 12px;
