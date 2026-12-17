@@ -16,7 +16,7 @@ Marketing site for OpenSprint, a managed IT services company in Sydney. Live at 
 
 - `public/`: everything that gets published. Cloudflare Pages serves this folder as the site.
 - `public/_headers`: security headers, including the CSP. When adding a third-party script, frame or image, update the CSP or it will be blocked.
-- Plans: Business ($180) and Complete ($240), per user per month ex GST, including Microsoft 365 Business Premium, with a 5-user minimum. Prices appear in several places. When changing them, update all of these: `index.html` (hero line and pricing teaser), `pricing.html` (meta description, plan cards, calculator `data-price` and `data-min-users`, FAQ), `contact.html` (plan dropdown) and the plan list in `functions/api/contact.js`.
+- Plans: Business ($180) and Complete ($240), per user per month, including Microsoft 365 Business Premium, with a 5-user minimum. No GST is charged while OpenSprint is not registered for GST. When that changes, update the footer, the pricing notes ("No GST is charged") and the calculator detail line in `public/js/site.js` and `pricing.html`. Prices appear in several places. When changing them, update all of these: `index.html` (hero line and pricing teaser), `pricing.html` (meta description, plan cards, calculator `data-price` and `data-min-users`, FAQ), `contact.html` (plan dropdown) and the plan list in `functions/api/contact.js`.
 - `functions/api/contact.js`: the contact form handler (a Cloudflare Pages Function). It must stay outside `public/`.
 
 ## Adding a page

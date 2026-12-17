@@ -47,8 +47,8 @@ if (calc) {
     const monthly = billed * price;
     total.textContent = aud.format(monthly);
     detail.textContent = users < min
-      ? `Our minimum is ${min} users, so this is the price for ${min} users × ${aud.format(price)} on ${plan.dataset.name}. ${aud.format(monthly * 1.1)} a month including GST.`
-      : `${users} users × ${aud.format(price)} on ${plan.dataset.name}. ${aud.format(monthly * 1.1)} a month including GST.`;
+      ? `Our minimum is ${min} users, so this is the price for ${min} users × ${aud.format(price)} on ${plan.dataset.name}.`
+      : `${users} users × ${aud.format(price)} on ${plan.dataset.name}.`;
     quote.href = `/contact?plan=${plan.value}&users=${users}`;
   };
 
