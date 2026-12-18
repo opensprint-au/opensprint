@@ -5,7 +5,7 @@ document.querySelectorAll('[data-year]').forEach((el) => {
   el.textContent = new Date().getFullYear();
 });
 
-// Clock in the hero taskbar illustration (en-AU, e.g. 10:24 am and 16/11/2026),
+// Clock in the taskbar illustrations on the home and help pages (en-AU, e.g. 10:24 am and 16/11/2026),
 // refreshed at the start of each minute
 const nowEls = document.querySelectorAll('[data-now]');
 const todayEls = document.querySelectorAll('[data-today]');
